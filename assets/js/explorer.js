@@ -18,7 +18,7 @@
   const wireSvg = $("#wires");
   const wireLabels = $("#wire-labels");
 
-  const state = { mode: "corpus", filter: null, query: "", open: null };
+  const state = { mode: "corpus", filter: null, query: "", open: null, preview: null };
 
   // ------------------------------------------------------------ membership
   const members = {};
@@ -30,7 +30,9 @@
 
   // ------------------------------------------------------------ counts & classes
   function paintNodes() {
-    const open = state.open != null ? byId.get(state.open) : null;
+    // hovered paper wins over the clicked one; both trace the paper through the framework
+    const tracedId = state.preview != null ? state.preview : state.open;
+    const open = tracedId != null ? byId.get(tracedId) : null;
     for (const el of nodeEls) {
       const id = el.dataset.node;
       const all = members[id];
@@ -47,7 +49,7 @@
       el.classList.toggle("is-hit", hit);
       el.classList.toggle("is-dim", !!open && !hit);
     }
-      
+    // whole groups (blocks) that contain the traced paper
     for (const b of $$(".blk", fw)) {
       const hasHit = !!open && !!b.querySelector(".node.is-hit");
       const neutral = b.classList.contains("blk-form") || b.classList.contains("blk-ix");
@@ -235,6 +237,25 @@
     selectNode(id);
     if (keep != null && state.filter && state.filter.ids.has(keep)) { state.open = keep; render(); scrollToOpen(); }
   }
+
+  // hover (or keyboard focus) on a work previews its trace without clicking
+  function setPreview(id) {
+    if (state.preview === id) return;
+    state.preview = id;
+    paintNodes();
+  }
+  if (window.matchMedia("(hover: hover)").matches) {
+    list.addEventListener("pointerover", (e) => {
+      const li = e.target.closest(".pi[data-id]");
+      if (li) setPreview(Number(li.dataset.id));
+    });
+    list.addEventListener("pointerleave", () => setPreview(null));
+  }
+  list.addEventListener("focusin", (e) => {
+    const li = e.target.closest(".pi[data-id]");
+    if (li) setPreview(Number(li.dataset.id));
+  });
+  list.addEventListener("focusout", (e) => { if (!list.contains(e.relatedTarget)) setPreview(null); });
 
   status.addEventListener("click", (e) => { if (e.target.closest("[data-clear]")) clearFilter(); });
 
