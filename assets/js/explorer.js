@@ -47,6 +47,13 @@
       el.classList.toggle("is-hit", hit);
       el.classList.toggle("is-dim", !!open && !hit);
     }
+      
+    for (const b of $$(".blk", fw)) {
+      const hasHit = !!open && !!b.querySelector(".node.is-hit");
+      const neutral = b.classList.contains("blk-form") || b.classList.contains("blk-ix");
+      b.classList.toggle("is-hit", hasHit);
+      b.classList.toggle("is-dim", !!open && !hasHit && !neutral);
+    }
     $("#n-corpus").textContent = PAPERS.filter((p) => p.corpus).length;
     $("#n-all").textContent = PAPERS.length;
     $$(".seg button").forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.mode === state.mode)));
