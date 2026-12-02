@@ -223,6 +223,11 @@ kbd { font-family: var(--sans); font-size: 12px; font-weight: 650; padding: 2px 
 .blk-eval { grid-area: eval; } .blk-learn { grid-area: learn; } .blk-alt { grid-area: alt; } .blk-ix { grid-area: ix; }
 
 .blk { position: relative; z-index: 1; background: var(--surface); border: 1px solid var(--line); border-radius: var(--r-lg); padding: 12px; display: flex; flex-direction: column; gap: 7px; min-width: 0; }
+.blk { transition: opacity .15s ease, box-shadow .15s ease, background-color .15s ease, border-color .15s ease; }
+.blk.is-hit { border-color: #C99A1A; background: #FFFBEF; box-shadow: 0 0 0 2px #EBC75E, 0 8px 22px rgba(201, 154, 26, .18); }
+.blk.is-hit .sec-no { background: var(--hit); color: var(--ink); }
+.blk.is-dim { opacity: .4; }
+.blk.is-dim .node.is-dim { opacity: 1; }
 .blk-h { font-size: 14px; font-weight: 700; color: var(--ink); line-height: 1.25; margin: 0 0 3px; display: flex; align-items: baseline; gap: 8px; }
 .sec-no { font-family: var(--math); font-size: 13px; font-weight: 600; color: var(--struct); background: var(--struct-tint); border-radius: 5px; padding: 0 6px; flex: none; }
 .blk-sub { font-size: 12px; color: var(--ink-3); margin: 4px 0 0; font-weight: 600; }
