@@ -18,7 +18,6 @@ Search `index.html` for `EDIT` and `TODO`:
 
 - authors, author links and affiliations (hero)
 - arXiv and GitHub links (navigation, hero button, footer)
-- the abstract (the current text is a draft written from the introduction)
 - the BibTeX entry
 - `assets/img/fig1-growth.png`: Fig. 1 extracted from the PDF at its embedded resolution; replace it with a higher-resolution export if you have one
 
@@ -29,7 +28,7 @@ index.html               page structure and static text
 assets/css/style.css     all styles (colour tokens at the top)
 assets/js/explorer.js    framework explorer: module filters, list, tracing, connectors
 assets/js/main.js        hero strip, findings matrix, Table VII links, BibTeX copy
-data/papers.js           one entry per bibliography item (176), 107 flagged as corpus
+data/papers.js           one entry per bibliography item (176), 104 flagged as corpus
 data/taxonomy.js         module labels, descriptions and the rule that fills each module
 assets/img/              favicon, Fig. 1, and Fig. 2 as the static fallback
 ```
@@ -57,7 +56,7 @@ A corpus entry looks like this:
   "spaceDetail": "Pose (pos. + ori., bounded)",
   "training": "real",             // sim | sim2real | simreal | real
   "trainingFlag": null,           // distilled (¶) | replayed (‡) | null
-  "sections": ["IV-A", "VI-A"],   // where the survey cites it
+  "sections": ["I", "III-D", "IV-A", "VI-A", "VI-B", "VII-B", "VII-D"],   // where the survey text cites it
   "obs": []                       // vision | force | proprio | language
 }
 ```
@@ -69,4 +68,4 @@ A corpus entry looks like this:
 
 ## How the classification was built
 
-`papers.js` was generated from the survey PDF: family, base policy, residual space and training regime come from Tables II–V; the correction space uses the first component listed in each row, as in Table VI. Section tags come from the citations in the body of Sections II-B to IX-A.
+`papers.js` was generated from the survey PDF (version with 104 works): family, base policy, residual space and training regime come from Tables II–V, the correction space from the row of Table VI, and the distilled/replayed flags from Tables II–V and VII. Section tags come from the citations in the body text of Sections I to X; citations that appear only in tables or figure captions are not counted, so nine corpus works that the paper lists only in its tables have no section tag. The benchmark modules list the benchmark paper and the corpus works that report experiments on it.

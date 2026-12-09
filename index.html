@@ -4,16 +4,16 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Learning What’s Left: A Survey of Residual Reinforcement Learning for Robotic Manipulation</title>
-  <meta name="description" content="Project page of the survey on residual reinforcement learning for robotic manipulation, with an interactive map of 107 works by base policy, correction space and training regime.">
+  <meta name="description" content="Project page of the survey on residual reinforcement learning for robotic manipulation, with an interactive map of 104 works by base policy, correction space and training regime.">
   <meta name="theme-color" content="#F5F7FA">
   <meta property="og:title" content="Learning What’s Left: A Survey of Residual RL for Robotic Manipulation">
-  <meta property="og:description" content="Interactive map of 107 residual RL works: base-policy families, correction spaces, learning and evaluation.">
+  <meta property="og:description" content="Interactive map of 104 residual RL works: base-policy families, correction spaces, learning and evaluation.">
   <meta property="og:type" content="website">
   <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wdth,wght@0,62..125,100..900;1,62..125,100..900&family=STIX+Two+Text:ital,wght@0,400..700;1,400..700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/style.css?v=104">
 </head>
 <body>
   <a class="skip" href="#explorer">Skip to the explorer</a>
@@ -72,7 +72,7 @@
 
     <div class="wrap corpus">
       <div class="strip-labels" id="strip-labels" aria-hidden="true"></div>
-      <div class="strip" id="strip" role="img" aria-label="The 107 works in the corpus: 39 classical, 14 RL-pretrained, 42 demonstration-based and 12 LBM base policies"></div>
+      <div class="strip" id="strip" role="img" aria-label="The 104 works in the corpus: 36 classical, 14 RL-pretrained, 42 demonstration-based and 12 LBM base policies"></div>
       <p class="strip-note">Each mark is one work in the corpus, grouped by the family of its base policy. Select a mark to trace that work in the explorer.</p>
     </div>
   </header>
@@ -82,9 +82,8 @@
       <div class="wrap overview-grid">
         <div>
           <h2>Overview</h2>
-          <!-- TODO: replace this draft with the paper's abstract -->
-          <p class="lead">Residual reinforcement learning keeps an existing controller or pretrained policy fixed and trains a separate corrective policy on top of it with RL. The idea started as a way to refine hand-designed and model-based controllers. It now also covers diffusion and flow policies learned from demonstrations, RL-pretrained motor skills and large vision-language-action models.</p>
-          <p>This survey reviews 107 residual RL works in robotic manipulation, from 2018 to November 2026. We organise them by the family of the base policy and by where the correction enters the control pipeline, then examine learning algorithms, rewards and sample efficiency, application domains and evaluation practice. We also position residual RL against fine-tuning, policy steering and supervised residuals, and close with open questions on when a residual is the right tool.</p>
+          <p class="lead">Residual reinforcement learning (RL) adapts an existing controller or pretrained policy by learning, through RL, a correction to its behavior while the base itself remains fixed. First used to refine hand-designed controllers, it is now applied to imitation-learned policies, RL-pretrained motor skills, and large behavior models.</p>
+          <p>This survey reviews 104 works on residual RL for robotic manipulation. We organize them into four families according to the source of the nominal behavior and analyze where the correction is applied, how it is learned, and in which tasks. Beyond organizing the literature, we audit the experimental evidence of every work: what the residual is compared against, whether the residual itself runs on a robot, and at what cost. The residual runs on a physical robot in 68% of the works, but only 39% compare it with another way of adapting the same base, and few of these comparisons control the data or interaction budget. Where such comparisons exist, the residual usually learns faster and preserves the base, while fine-tuning or steering can match or exceed it in final performance on some tasks. Most evidence comes from insertion and assembly, where the base is already close to the solution. We conclude with research directions and a minimum reporting checklist for residual RL experiments.</p>
         </div>
         <div>
           <h3 class="h-quiet">What the survey contributes</h3>
@@ -94,6 +93,7 @@
             <div><dt>How residuals are learned</dt><dd>On- and off-policy algorithms, constrained exploration, reward design and the evidence on sample efficiency.</dd></div>
             <div><dt>How they are evaluated</dt><dd>Application domains, benchmarks, sim-to-real practice and the reporting gaps that block comparison.</dd></div>
             <div><dt>Where residuals fit</dt><dd>A comparison with fine-tuning, critic-guided selection and policy steering, and the open challenges that follow.</dd></div>
+            <div><dt>An audit of the evidence</dt><dd>For every work: what the residual is compared against, whether the residual itself runs on a robot, and which approach wins when several are tried on the same base.</dd></div>
           </dl>
         </div>
       </div>
@@ -103,7 +103,7 @@
       <div class="wrap-wide">
         <div class="ex-head">
           <h2>Framework explorer</h2>
-          <p>The overview figure of the survey, connected to the corpus. Each module lists the works that belong to it: modules for base policies, correction spaces and training come from Tables II–V; the others list the works cited in that section.</p>
+          <p>The overview figure of the survey, connected to the corpus. Each module lists the works that belong to it: modules for base policies, correction spaces and training come from Tables II–VI; benchmark modules list the works evaluated on that benchmark; the others list the works cited in the text of that section.</p>
           <ul class="hints">
             <li><kbd>Click</kbd> a module to list its works</li>
             <li><kbd>Hover</kbd> a work to trace it through the framework; click to pin it</li>
@@ -202,10 +202,10 @@
                 <h3 class="blk-h" id="h-app"><span class="sec-no">VI</span>Applications</h3>
                 <div class="app-grid">
                   <button type="button" class="node app" data-node="app-assembly"><span class="nl">Assembly &amp; insertion</span><span class="nc"></span></button>
-                  <button type="button" class="node app" data-node="app-dex"><span class="nl">Grasping &amp; dexterous</span><span class="nc"></span></button>
                   <button type="button" class="node app" data-node="app-tabletop"><span class="nl">Tabletop manipulation</span><span class="nc"></span></button>
+                  <button type="button" class="node app" data-node="app-dex"><span class="nl">Grasping &amp; dexterous</span><span class="nc"></span></button>
                   <button type="button" class="node app" data-node="app-wb"><span class="nl">Whole-body &amp; loco-manip.</span><span class="nc"></span></button>
-                  <button type="button" class="node app" data-node="app-other"><span class="nl">Deformable, dynamic &amp; specialized</span><span class="nc"></span></button>
+                  <button type="button" class="node app" data-node="app-other"><span class="nl">Specialized applications</span><span class="nc"></span></button>
                 </div>
               </section>
 
@@ -301,19 +301,20 @@
 
         <div class="finding finding-wide">
           <h3>Residual RL among other ways to adapt a policy</h3>
-          <p class="muted">Table VII of the paper. “Fixed base” means the nominal policy’s parameters stay unchanged during that adaptation stage. Select a reference to see it in the explorer.</p>
+          <p class="muted">Table X of the paper. “Fixed base” means the effective parameterization of the nominal policy stays unchanged during that adaptation stage. Select a reference to see it in the explorer.</p>
           <div class="table-scroll">
             <table class="ptable">
               <thead><tr><th scope="col">Paradigm</th><th scope="col">Adaptation mechanism</th><th scope="col">Learning signal</th><th scope="col">Fixed base</th><th scope="col">Examples</th></tr></thead>
               <tbody>
-                <tr><th scope="row">Policy fine-tuning</th><td>Updates the parameters of the nominal policy</td><td>Demonstrations or rewards</td><td class="no">No</td><td><button class="ref" data-ref="158">[158]</button> <button class="ref" data-ref="162">[162]</button></td></tr>
+                <tr><th scope="row">Direct weight fine-tuning</th><td>Updates existing parameters of the nominal policy</td><td>Demonstrations or rewards</td><td class="no">No</td><td><button class="ref" data-ref="159">[159]</button> <button class="ref" data-ref="166">[166]</button></td></tr>
+                <tr><th scope="row">Parameter-efficient fine-tuning (PEFT)</th><td>Learns parameter-efficient updates or adapters within the nominal policy</td><td>Demonstrations or rewards</td><td class="no">No</td><td><button class="ref" data-ref="136">[136]</button> <button class="ref" data-ref="165">[165]</button></td></tr>
                 <tr><th scope="row">Hybrid adaptation</th><td>Updates the base while learning additional action-editing and selection mechanisms</td><td>Demonstrations and rewards</td><td class="no">No</td><td><button class="ref" data-ref="167">[167]</button></td></tr>
-                <tr><th scope="row">Critic-guided selection</th><td>Selects among actions sampled from the frozen base</td><td>Value estimates learned from rewards</td><td class="yes">Yes</td><td><button class="ref" data-ref="158">[158]</button> <button class="ref" data-ref="169">[169]</button></td></tr>
+                <tr><th scope="row">Critic-guided selection</th><td>Selects among actions sampled from the frozen base</td><td>Value estimates learned from rewards</td><td class="yes">Yes</td><td><button class="ref" data-ref="166">[166]</button> <button class="ref" data-ref="169">[169]</button></td></tr>
                 <tr><th scope="row">Supervised generative steering</th><td>Modifies the generative process using a learned proxy-derived correction</td><td>Demonstrations</td><td class="yes">Yes</td><td><button class="ref" data-ref="168">[168]</button></td></tr>
                 <tr><th scope="row">Latent-noise RL steering</th><td>Learns to select the initial noise supplied to a frozen generative policy</td><td>Rewards</td><td class="yes">Yes</td><td><button class="ref" data-ref="170">[170]</button></td></tr>
                 <tr><th scope="row">Proposal-conditioned RL refinement</th><td>Directly predicts executed actions conditioned on nominal proposals</td><td>Rewards</td><td class="yes">Yes*</td><td><button class="ref" data-ref="171">[171]</button> <button class="ref" data-ref="172">[172]</button></td></tr>
                 <tr><th scope="row">Supervised residual adaptation</th><td>Composes learned corrections with nominal behaviour</td><td>Labels or human corrections</td><td class="yes">Yes</td><td><button class="ref" data-ref="173">[173]</button> <button class="ref" data-ref="174">[174]</button> <button class="ref" data-ref="175">[175]</button></td></tr>
-                <tr class="is-us"><th scope="row">Residual RL</th><td>Explicitly composes RL-trained corrections with nominal actions, control variables or representations</td><td>Rewards</td><td class="yes">Yes</td><td><a href="#explorer">The 107 works in the corpus</a></td></tr>
+                <tr class="is-us"><th scope="row">Residual RL</th><td>Explicitly composes RL-trained corrections with nominal actions, controller variables or representations</td><td>Rewards</td><td class="yes">Yes</td><td><a href="#explorer">The 104 works in the corpus</a></td></tr>
               </tbody>
             </table>
           </div>
@@ -323,11 +324,12 @@
         <div class="finding finding-wide">
           <h3>Open challenges</h3>
           <ol class="challenges" type="A">
-            <li><strong>When is residual adaptation preferable?</strong> Direct comparisons with fine-tuning, critic-guided refinement and steering on shared foundation-policy benchmarks are still missing.</li>
-            <li><strong>Residuals for large behaviour models.</strong> Whether to correct in action space, in latent space or by steering, and how corrections interact with action chunks and replanning.</li>
-            <li><strong>Long-horizon credit assignment.</strong> A correction that helps one subtask can hurt the next; learning signals need to reflect downstream progress.</li>
-            <li><strong>Sample-efficient real-world adaptation.</strong> Reuse prior experience, prioritise informative trials, and report resets, human effort and hardware wear.</li>
-            <li><strong>Reliable, reproducible evaluation.</strong> Matched training budgets, reported base-policy performance and improvement over the base alongside success rates.</li>
+            <li><strong>When is residual adaptation preferable to updating the base?</strong> Adapt the same base with a residual, with direct fine-tuning and with steering under a matched interaction budget, and report learning curves, final success and retention of the base’s skills.</li>
+            <li><strong>Residual adaptation for large behavior models.</strong> Let the residual act on interaction variables of a frozen LBM, such as stiffness or force targets, and return what it learns to the generalist by distillation or merging.</li>
+            <li><strong>Long-horizon credit assignment.</strong> Critics that estimate the probability of completing the remaining subtasks, and benchmarks that report success per stage as well as for the whole task.</li>
+            <li><strong>Sample-efficient real-world adaptation.</strong> Report real-world cost in operator time, resets and wall-clock time, and design residuals around the sensing that only hardware provides.</li>
+            <li><strong>Reliable and reproducible evaluation.</strong> Consistent reporting of the minimum information in the paper’s checklist (Table XI): base, alternative, budget, residual, deployment, trials and retention.</li>
+            <li><strong>Beyond the current scope.</strong> Tasks far from the base, the residual as a source of data for generalist policies, and residuals on the interaction variables of learned policies.</li>
           </ol>
         </div>
       </div>
@@ -361,9 +363,9 @@
 
   <div class="tip" id="tip" role="tooltip" hidden></div>
 
-  <script src="data/papers.js"></script>
-  <script src="data/taxonomy.js"></script>
-  <script src="assets/js/explorer.js"></script>
-  <script src="assets/js/main.js"></script>
+  <script src="data/papers.js?v=104"></script>
+  <script src="data/taxonomy.js?v=104"></script>
+  <script src="assets/js/explorer.js?v=104"></script>
+  <script src="assets/js/main.js?v=104"></script>
 </body>
 </html>
