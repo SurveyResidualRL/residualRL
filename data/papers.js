@@ -116,7 +116,8 @@ window.SURVEY_PAPERS = [
    "V-A",
    "V-B",
    "V-C",
-   "V-D"
+   "V-D",
+   "VI-C"
   ],
   "method": "RPL",
   "family": "classical",
@@ -246,6 +247,7 @@ window.SURVEY_PAPERS = [
   "arxiv": null,
   "corpus": true,
   "sections": [
+   "VII-A",
    "VII-B",
    "VII-C"
   ],
@@ -270,7 +272,9 @@ window.SURVEY_PAPERS = [
   "link": "https://arxiv.org/abs/2609.30868",
   "arxiv": "2609.30868",
   "corpus": true,
-  "sections": [],
+  "sections": [
+   "VI-C"
+  ],
   "method": "VLaRL",
   "family": "lbm",
   "subgroup": null,
@@ -294,7 +298,8 @@ window.SURVEY_PAPERS = [
   "corpus": true,
   "sections": [
    "IV-A",
-   "VI-A"
+   "VI-A",
+   "VI-C"
   ],
   "method": "ForceRFT",
   "family": "lbm",
@@ -344,7 +349,8 @@ window.SURVEY_PAPERS = [
   "corpus": true,
   "sections": [
    "II-B",
-   "IV-D"
+   "IV-D",
+   "VI-C"
   ],
   "method": "ZPRL",
   "family": "demo",
@@ -576,7 +582,7 @@ window.SURVEY_PAPERS = [
   "arxiv": "2603.12243",
   "corpus": true,
   "sections": [
-   "VI-D",
+   "VI-E",
    "VII-B"
   ],
   "method": "HandelBot",
@@ -603,7 +609,7 @@ window.SURVEY_PAPERS = [
   "sections": [
    "IV-A",
    "V-C",
-   "VI-C"
+   "VI-D"
   ],
   "method": "ResMimic",
   "family": "rl",
@@ -628,6 +634,7 @@ window.SURVEY_PAPERS = [
   "corpus": true,
   "sections": [
    "IV-A",
+   "VI-C",
    "VII-B"
   ],
   "method": "Kim et al.",
@@ -725,7 +732,8 @@ window.SURVEY_PAPERS = [
   "sections": [
    "II-B",
    "IV-A",
-   "IV-B"
+   "IV-B",
+   "VI-C"
   ],
   "method": "RCP",
   "family": "demo",
@@ -776,7 +784,7 @@ window.SURVEY_PAPERS = [
   "sections": [
    "II-B",
    "IV-A",
-   "VI-D"
+   "VI-E"
   ],
   "method": "Yang and Das",
   "family": "classical",
@@ -802,7 +810,7 @@ window.SURVEY_PAPERS = [
   "sections": [
    "II-B",
    "IV-A",
-   "VI-C",
+   "VI-D",
    "VII-C"
   ],
   "method": "Ma et al.",
@@ -1085,7 +1093,7 @@ window.SURVEY_PAPERS = [
   "arxiv": null,
   "corpus": true,
   "sections": [
-   "VI-D",
+   "VI-E",
    "VII-A"
   ],
   "method": "Yang et al.",
@@ -1136,7 +1144,8 @@ window.SURVEY_PAPERS = [
   "arxiv": "2511.07416",
   "corpus": true,
   "sections": [
-   "IV-A"
+   "IV-A",
+   "VI-C"
   ],
   "method": "PhysWorld",
   "family": "classical",
@@ -1160,7 +1169,7 @@ window.SURVEY_PAPERS = [
   "arxiv": "2610.37535",
   "corpus": true,
   "sections": [
-   "VI-D"
+   "VI-E"
   ],
   "method": "StabBot",
   "family": "classical",
@@ -1184,7 +1193,7 @@ window.SURVEY_PAPERS = [
   "arxiv": "2609.33053",
   "corpus": true,
   "sections": [
-   "VI-D"
+   "VI-E"
   ],
   "method": "SwingRL",
   "family": "classical",
@@ -1231,7 +1240,7 @@ window.SURVEY_PAPERS = [
   "corpus": true,
   "sections": [
    "IV-C",
-   "VI-D"
+   "VI-E"
   ],
   "method": "RotateIt!",
   "family": "classical",
@@ -1255,7 +1264,7 @@ window.SURVEY_PAPERS = [
   "arxiv": "2605.15480",
   "corpus": true,
   "sections": [
-   "VI-D"
+   "VI-E"
   ],
   "method": "Deng et al.",
   "family": "classical",
@@ -1305,7 +1314,7 @@ window.SURVEY_PAPERS = [
   "corpus": true,
   "sections": [
    "IV-A",
-   "VI-D"
+   "VI-E"
   ],
   "method": "Li et al.",
   "family": "classical",
@@ -1353,7 +1362,7 @@ window.SURVEY_PAPERS = [
   "arxiv": null,
   "corpus": true,
   "sections": [
-   "VI-D"
+   "VI-E"
   ],
   "method": "Huang et al.",
   "family": "classical",
@@ -1425,8 +1434,7 @@ window.SURVEY_PAPERS = [
   "arxiv": null,
   "corpus": true,
   "sections": [
-   "IV-C",
-   "VI-D"
+   "IV-C"
   ],
   "method": "Wu et al.",
   "family": "classical",
@@ -1475,7 +1483,7 @@ window.SURVEY_PAPERS = [
   "corpus": true,
   "sections": [
    "IV-C",
-   "VI-D"
+   "VI-E"
   ],
   "method": "Zhu et al.",
   "family": "classical",
@@ -1573,7 +1581,7 @@ window.SURVEY_PAPERS = [
   "arxiv": "2603.22263",
   "corpus": true,
   "sections": [
-   "VI-D"
+   "VI-E"
   ],
   "method": "DexDrummer",
   "family": "classical",
@@ -1599,7 +1607,7 @@ window.SURVEY_PAPERS = [
   "sections": [
    "V-A",
    "V-B",
-   "VI-D"
+   "VI-E"
   ],
   "method": "DynaForge",
   "family": "classical",
@@ -1623,6 +1631,7 @@ window.SURVEY_PAPERS = [
   "arxiv": null,
   "corpus": true,
   "sections": [
+   "VI-C",
    "VII-B"
   ],
   "method": "Chen et al.",
@@ -1727,7 +1736,7 @@ window.SURVEY_PAPERS = [
   "arxiv": null,
   "corpus": true,
   "sections": [
-   "VI-C"
+   "VI-D"
   ],
   "method": "HiLMa-Res",
   "family": "rl",
@@ -1775,7 +1784,7 @@ window.SURVEY_PAPERS = [
   "sections": [
    "IV-D",
    "V-A",
-   "VI-C"
+   "VI-D"
   ],
   "method": "CoorDex",
   "family": "rl",
@@ -1799,7 +1808,7 @@ window.SURVEY_PAPERS = [
   "arxiv": null,
   "corpus": true,
   "sections": [
-   "VI-C"
+   "VI-D"
   ],
   "method": "Pan et al.",
   "family": "rl",
@@ -1866,7 +1875,9 @@ window.SURVEY_PAPERS = [
   "link": "https://arxiv.org/abs/2606.31043",
   "arxiv": "2606.31043",
   "corpus": true,
-  "sections": [],
+  "sections": [
+   "VII-A"
+  ],
   "method": "Warp",
   "family": "rl",
   "subgroup": null,
@@ -1911,7 +1922,8 @@ window.SURVEY_PAPERS = [
   "arxiv": "2106.08050",
   "corpus": true,
   "sections": [
-   "V-D"
+   "V-D",
+   "VI-C"
   ],
   "method": "Alakuijala et al.",
   "family": "demo",
@@ -1934,7 +1946,9 @@ window.SURVEY_PAPERS = [
   "link": null,
   "arxiv": null,
   "corpus": true,
-  "sections": [],
+  "sections": [
+   "VI-C"
+  ],
   "method": "ReSkill",
   "family": "demo",
   "subgroup": "il",
@@ -1983,7 +1997,8 @@ window.SURVEY_PAPERS = [
   "arxiv": null,
   "corpus": true,
   "sections": [
-   "IV-B"
+   "IV-B",
+   "VI-C"
   ],
   "method": "DP-RRL",
   "family": "demo",
@@ -2370,6 +2385,7 @@ window.SURVEY_PAPERS = [
   "corpus": true,
   "sections": [
    "V-C",
+   "VI-C",
    "VII-B"
   ],
   "method": "FISH",
@@ -2508,7 +2524,8 @@ window.SURVEY_PAPERS = [
   "arxiv": null,
   "corpus": true,
   "sections": [
-   "V-D"
+   "V-D",
+   "VII-A"
   ],
   "method": "DAWN",
   "family": "demo",
@@ -2531,7 +2548,9 @@ window.SURVEY_PAPERS = [
   "link": "https://arxiv.org/abs/2603.10263",
   "arxiv": "2603.10263",
   "corpus": true,
-  "sections": [],
+  "sections": [
+   "VII-A"
+  ],
   "method": "DICE",
   "family": "demo",
   "subgroup": "il",
@@ -2720,7 +2739,8 @@ window.SURVEY_PAPERS = [
   "arxiv": "2611.04543",
   "corpus": true,
   "sections": [
-   "IV-D"
+   "IV-D",
+   "VII-A"
   ],
   "method": "CANDO",
   "family": "demo",
@@ -2865,6 +2885,7 @@ window.SURVEY_PAPERS = [
   "sections": [
    "V-C",
    "V-D",
+   "VI-C",
    "VII-A",
    "VII-C"
   ],
@@ -2904,7 +2925,8 @@ window.SURVEY_PAPERS = [
   "corpus": true,
   "sections": [
    "V-A",
-   "V-C"
+   "V-C",
+   "VI-C"
   ],
   "method": "ReCoVLA",
   "family": "lbm",
@@ -2953,7 +2975,9 @@ window.SURVEY_PAPERS = [
   "link": "https://arxiv.org/abs/2610.41663",
   "arxiv": "2610.41663",
   "corpus": true,
-  "sections": [],
+  "sections": [
+   "VII-A"
+  ],
   "method": "ResMerge",
   "family": "lbm",
   "subgroup": null,
@@ -3014,7 +3038,9 @@ window.SURVEY_PAPERS = [
   "link": null,
   "arxiv": null,
   "corpus": true,
-  "sections": [],
+  "sections": [
+   "VI-C"
+  ],
   "method": "de Bakker et al.",
   "family": "lbm",
   "subgroup": null,
@@ -3038,6 +3064,7 @@ window.SURVEY_PAPERS = [
   "corpus": true,
   "sections": [
    "V-C",
+   "VII-A",
    "VII-B"
   ],
   "method": "Scherer et al.",
@@ -3061,7 +3088,9 @@ window.SURVEY_PAPERS = [
   "link": "https://arxiv.org/abs/2606.22860",
   "arxiv": "2606.22860",
   "corpus": true,
-  "sections": [],
+  "sections": [
+   "VI-C"
+  ],
   "method": "HiL-ResRL",
   "family": "lbm",
   "subgroup": null,
@@ -3109,6 +3138,7 @@ window.SURVEY_PAPERS = [
   "corpus": true,
   "sections": [
    "V-C",
+   "VI-C",
    "VII-B",
    "VII-C"
   ],
